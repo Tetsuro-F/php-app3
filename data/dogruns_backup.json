@@ -1,0 +1,167 @@
+[
+    {
+        "id": "dogrun_6a3112b48ba739.57462484",
+        "name": "神代植物公園",
+        "address": "神代植物公園, 調布市, 東京都, 182-0013, 日本",
+        "lat": 35.6699056,
+        "lng": 139.5479592,
+        "created_at": "2026-06-16 18:09:08",
+        "updated_at": "2026-06-16 18:10:58",
+        "reviews": [
+            {
+                "id": "review_6a3112b48b9922.08664115",
+                "created_at": "2026-06-16 18:09:08",
+                "size": "tennis_2",
+                "surface": "soil",
+                "toilet": "no",
+                "parking": "yes",
+                "area_separated": "yes",
+                "dog_areas": [
+                    "large",
+                    "medium",
+                    "small"
+                ],
+                "good_comment": "きれいでよかった。",
+                "bad_comment": "",
+                "scores": {
+                    "size": 16,
+                    "surface": 14,
+                    "toilet": 0,
+                    "parking": 15,
+                    "dog_areas": 20,
+                    "good_comment": 2,
+                    "bad_comment": 0
+                },
+                "total_score": 67
+            },
+            {
+                "id": "review_6a31132256a143.02378899",
+                "created_at": "2026-06-16 18:10:58",
+                "size": "tennis_2",
+                "surface": "grass",
+                "toilet": "yes",
+                "parking": "yes",
+                "area_separated": "yes",
+                "dog_areas": [
+                    "large",
+                    "medium",
+                    "small"
+                ],
+                "good_comment": "安全だった。",
+                "bad_comment": "",
+                "scores": {
+                    "size": 16,
+                    "surface": 20,
+                    "toilet": 15,
+                    "parking": 15,
+                    "dog_areas": 20,
+                    "good_comment": 2,
+                    "bad_comment": 0
+                },
+                "total_score": 88
+            }
+        ]
+    },
+    {
+        "id": "dogrun_6a311436769e14.47177827",
+        "name": "代々木公園",
+        "address": "代々木公園, 宇田川 遊歩道, 富ヶ谷一丁目, 富ヶ谷, 渋谷区, 東京都, 151-0063, 日本",
+        "lat": 35.6690693,
+        "lng": 139.6901201,
+        "created_at": "2026-06-16 18:15:34",
+        "updated_at": "2026-06-16 18:15:34",
+        "reviews": [
+            {
+                "id": "review_6a311436767a67.35125982",
+                "created_at": "2026-06-16 18:15:34",
+                "size": "tennis_more",
+                "surface": "asphalt",
+                "toilet": "yes",
+                "parking": "no",
+                "area_separated": "no",
+                "dog_areas": [],
+                "good_comment": "広かった",
+                "bad_comment": "",
+                "scores": {
+                    "size": 20,
+                    "surface": 8,
+                    "toilet": 15,
+                    "parking": 0,
+                    "dog_areas": 0,
+                    "good_comment": 2,
+                    "bad_comment": 0
+                },
+                "total_score": 45
+            }
+        ]
+    },
+    {
+        "id": "dogrun_6a311a9283f160.72243688",
+        "name": "代々木第一体育館",
+        "address": "代々木第一体育館, 1, 神南二丁目, 神南, 渋谷区, 東京都, 150-0041, 日本",
+        "lat": 35.6676557,
+        "lng": 139.7001598,
+        "created_at": "2026-06-16 18:42:42",
+        "updated_at": "2026-06-16 18:42:42",
+        "reviews": [
+            {
+                "id": "review_6a311a9283ca40.52151778",
+                "created_at": "2026-06-16 18:42:42",
+                "size": "tennis_under",
+                "surface": "soil",
+                "toilet": "no",
+                "parking": "no",
+                "area_separated": "no",
+                "dog_areas": [],
+                "good_comment": "",
+                "bad_comment": "",
+                "scores": {
+                    "size": 5,
+                    "surface": 14,
+                    "toilet": 0,
+                    "parking": 0,
+                    "dog_areas": 0,
+                    "good_comment": 0,
+                    "bad_comment": 0
+                },
+                "total_score": 19
+            }
+        ]
+    },
+    {
+        "id": "dogrun_6a36442b69c126.19643147",
+        "name": "昭和記念公園",
+        "address": "昭和記念公園, 立川昭島線, 緑町, 富士見町, 立川市, 東京都, 190-8681, 日本",
+        "lat": 35.701881,
+        "lng": 139.410697,
+        "created_at": "2026-06-20 16:41:31",
+        "updated_at": "2026-06-20 16:41:31",
+        "reviews": [
+            {
+                "id": "review_6a36442b696413.33792113",
+                "created_at": "2026-06-20 16:41:31",
+                "size": "tennis_more",
+                "surface": "soil",
+                "toilet": "yes",
+                "parking": "yes",
+                "area_separated": "yes",
+                "dog_areas": [
+                    "large",
+                    "small"
+                ],
+                "good_comment": "",
+                "bad_comment": "混みすぎている",
+                "scores": {
+                    "size": 20,
+                    "surface": 14,
+                    "toilet": 15,
+                    "parking": 15,
+                    "dog_areas": 16,
+                    "good_comment": 0,
+                    "bad_comment": -1
+                },
+                "total_score": 79
+            }
+        ]
+    }
+]
